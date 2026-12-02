@@ -12,7 +12,9 @@ export default defineType({
   title: 'Case Study',
   icon: BulbOutlineIcon,
   fields: [
-    titleField({description: 'For cards.'}),
+    titleField({
+      description: 'The heading on its card. The Case Studies page heads it with the Partner.',
+    }),
     defineField({
       name: 'partner',
       type: 'string',

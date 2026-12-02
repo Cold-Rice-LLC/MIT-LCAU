@@ -14,6 +14,13 @@ export const linkTargetFields = ({required = false, files = false} = {}) => [
     name: 'linkType',
     type: 'string',
     title: 'Link Type',
+    description: [
+      'Internal: a page on this site. External: another website, an email address or a phone number.',
+      files && 'File: an upload, like a PDF.',
+      !required && 'None: no link.',
+    ]
+      .filter(Boolean)
+      .join(' '),
     options: {
       list: [
         // A radio can't be un-picked, so an optional link needs an explicit

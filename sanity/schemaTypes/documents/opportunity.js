@@ -38,6 +38,7 @@ export default defineType({
       name: 'postedOn',
       type: 'date',
       title: 'Posted On',
+      description: 'Shows at the top, and sorts the About page’s list, newest first.',
       fieldset: 'summary',
       initialValue: () => new Date().toISOString().slice(0, 10),
     }),

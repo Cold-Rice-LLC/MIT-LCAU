@@ -16,6 +16,8 @@ export default defineType({
       name: 'description',
       type: 'text',
       title: 'Description',
+      description:
+        'Under the title in search results and link previews. Leave empty to use the page’s excerpt, if it has one, or else Site Settings’ Meta Description.',
       rows: 3,
       validation: (rule) =>
         rule.max(160).warning('Search results cut descriptions off at about 160 characters.'),
@@ -24,7 +26,8 @@ export default defineType({
       name: 'image',
       type: 'image',
       title: 'Share Image',
-      description: 'Cropped to 1200 × 630 around the hotspot.',
+      description:
+        'Shows when the page is shared. Leave empty to use its card image, if it has one, or else Site Settings’. Cropped to 1200 × 630 around the hotspot.',
       options: {hotspot: true},
     }),
   ],

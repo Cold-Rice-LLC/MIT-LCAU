@@ -18,6 +18,7 @@ export default defineType({
       name: 'groups',
       type: 'array',
       title: 'Groups',
+      description: 'Each with a heading, small text and buttons, like Press or Project Credits.',
       of: [
         defineArrayMember({
           name: 'detailsGroup',
@@ -30,7 +31,12 @@ export default defineType({
               title: 'Heading',
               description: 'Like “Press” or “Project Website”. Optional.',
             }),
-            defineField({name: 'text', type: 'richText', title: 'Text'}),
+            defineField({
+              name: 'text',
+              type: 'richText',
+              title: 'Text',
+              description: 'Under the heading. Optional.',
+            }),
             linksField({
               title: 'Buttons',
               description: 'Like “Visit Project Website”, or “Download PDF” with a file.',

@@ -23,17 +23,23 @@ export default defineType({
       name: 'text',
       type: 'richText',
       title: 'Text',
+      description: 'Beside or under the media. Optional.',
     }),
     ...buttonsFields({
       note: 'Purple text under the text, like “This event is free and open to MIT students.”',
       links: 'Under the text and note, like “RSVP”.',
     }),
-    radioField('mediaType', 'Media', {Images: 'images', Video: 'video'}),
+    radioField(
+      'mediaType',
+      'Media',
+      {Images: 'images', Video: 'video'},
+      {description: 'One or two images, or a YouTube or Vimeo video.'},
+    ),
     defineField({
       name: 'images',
       type: 'array',
       title: 'Images',
-      description: 'One or two.',
+      description: 'One or two. Each caption shows under its image.',
       of: [{type: 'figure'}],
       validation: (rule) => rule.max(2),
       hidden: ({parent}) => parent?.mediaType === 'video',
@@ -42,6 +48,7 @@ export default defineType({
       name: 'video',
       type: 'video',
       title: 'Video',
+      description: 'Always above the text.',
       hidden: ({parent}) => parent?.mediaType !== 'video',
     }),
     radioField(
@@ -76,6 +83,7 @@ export default defineType({
       name: 'cards',
       type: 'object',
       title: 'Cards',
+      description: 'Under everything else in the section.',
       fields: [
         headingField({
           description: 'Smaller than the section’s own, like “Related Research”.',

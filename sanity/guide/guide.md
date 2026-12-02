@@ -198,7 +198,7 @@ A project has a **Year**, an exhibition **Opens** and **Closes** dates (and **Da
 
 **Education → Education Pages** are the programs under Education, like the PhD Program or SPURS, at `/education/` plus the slug. Each is a Title, Subtitle and modules.
 
-**Education → Courses** are the sponsored courses, at `/education/courses/` plus the slug. Each has a **Course Year**, Themes and Fields, People, an Excerpt, Image and modules, and lists in the Research Index alongside research and exhibitions.
+**Education → Courses** are the sponsored courses, at `/education/courses/` plus the slug. Each has a **Course Year**, Themes and Fields, People, an Excerpt, Image and modules, and lists in the Research Index alongside research and exhibitions. The year and fields show on its card and in the Index, not on the course's own page.
 
 **Education Landing** is built from modules.
 

@@ -14,8 +14,14 @@ export default defineType({
   icon: BulbOutlineIcon,
   fields: [
     headingField({initialValue: 'Case Studies'}),
-    radioField('source', 'Show', {'The latest three': 'latest', 'Picked by hand': 'picked'}),
+    radioField(
+      'source',
+      'Show',
+      {'The latest three': 'latest', 'Picked by hand': 'picked'},
+      {description: 'The latest update on their own as new ones are published.'},
+    ),
     referencesField('documents', 'Case Studies', 'caseStudy', {
+      description: 'In this order. Each links to its section of the Case Studies page.',
       hidden: ({parent}) => parent?.source !== 'picked',
     }),
     ...buttonsFields({

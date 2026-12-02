@@ -12,6 +12,7 @@ export default defineType({
       name: 'quote',
       type: 'text',
       title: 'Quote',
+      description: 'Shows as typed, line breaks included, so add quotation marks if it needs them.',
       rows: 4,
       validation: (rule) => rule.required(),
     }),
@@ -19,6 +20,7 @@ export default defineType({
       name: 'attribution',
       type: 'string',
       title: 'Attribution',
+      description: 'Who said it, under the quote. Optional.',
     }),
   ],
   preview: {

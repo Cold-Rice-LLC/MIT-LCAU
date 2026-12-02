@@ -27,6 +27,7 @@ export const titleField = (options = {}) =>
     name: 'title',
     type: 'string',
     title: 'Title',
+    description: 'The heading at the top of the page, and its name on cards and in lists.',
     validation: (rule) => rule.required(),
     ...options,
   })
@@ -60,6 +61,7 @@ export const yearField = (options = {}) =>
     name: 'year',
     type: 'number',
     title: 'Year',
+    description: 'On its cards, and what it’s sorted by, newest first.',
     validation: (rule) => rule.required().integer().min(1900).max(2100),
     ...options,
   })
@@ -70,6 +72,7 @@ export const dateField = (options = {}) =>
     name: 'date',
     type: 'date',
     title: 'Date',
+    description: 'On its cards and in lists, and what it’s sorted by, newest first.',
     initialValue: () => new Date().toISOString().slice(0, 10),
     validation: (rule) => rule.required(),
     ...options,
@@ -99,6 +102,8 @@ export const modulesField = (options = {}) =>
     name: 'modules',
     type: 'modules',
     title: 'Content',
+    description:
+      'The page’s sections, top to bottom: text, images, cards and more. “Add item” adds one; drag to reorder.',
     ...options,
   })
 
@@ -119,6 +124,8 @@ export const seoField = (options = {}) =>
     name: 'seo',
     type: 'seo',
     title: 'SEO',
+    description:
+      'How the page shows in search results and when shared. Optional: what’s left empty is filled in for you.',
     ...options,
   })
 
@@ -177,7 +184,8 @@ export const classificationFields = () => [
     description: 'Filters in the Index. The first shows on cards, as in “2025, Cities Initiative”.',
   }),
   referencesField('fields', 'Fields', 'researchField', {
-    description: 'Filters in the Index, like Transportation. Tags at the top of the page.',
+    description:
+      'Filters in the Index, like Transportation. Also tags at the top of research and exhibition pages.',
   }),
 ]
 

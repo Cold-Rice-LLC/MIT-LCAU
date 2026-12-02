@@ -14,11 +14,20 @@ export default defineType({
   icon: ImagesIcon,
   fields: [
     headingField(),
-    radioField('display', 'Display', {Carousel: 'carousel', Grid: 'grid'}),
+    radioField(
+      'display',
+      'Display',
+      {Carousel: 'carousel', Grid: 'grid'},
+      {
+        description:
+          'Carousel: one at a time, with arrows. Grid: all at once, each opening full-screen when clicked.',
+      },
+    ),
     defineField({
       name: 'images',
       type: 'array',
       title: 'Images',
+      description: 'In this order. Drag to reorder. Each caption shows under its image.',
       of: [{type: 'figure'}],
       options: {layout: 'grid'},
       validation: (rule) => rule.required().min(1),

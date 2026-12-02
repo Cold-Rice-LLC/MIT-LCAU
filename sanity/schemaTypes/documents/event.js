@@ -37,6 +37,7 @@ export default defineType({
       name: 'start',
       type: 'datetime',
       title: 'Starts',
+      description: 'What events are sorted by, and what makes it upcoming.',
       fieldset: 'when',
       validation: (rule) => rule.required(),
     }),
@@ -44,6 +45,7 @@ export default defineType({
       name: 'end',
       type: 'datetime',
       title: 'Ends',
+      description: 'Optional. It’s upcoming until then, or else all the day it starts.',
       fieldset: 'when',
       validation: (rule) =>
         rule.custom((end, {document}) =>
@@ -54,6 +56,7 @@ export default defineType({
       name: 'location',
       type: 'string',
       title: 'Location',
+      description: 'Where it’s held, beside the date on its page and cards.',
       fieldset: 'when',
     }),
     defineField({

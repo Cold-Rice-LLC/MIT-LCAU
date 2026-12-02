@@ -14,6 +14,7 @@ export default defineType({
       name: 'video',
       type: 'video',
       title: 'Video',
+      description: 'The full width of the page.',
       validation: (rule) => rule.required(),
     }),
   ],

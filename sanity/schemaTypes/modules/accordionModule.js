@@ -15,17 +15,19 @@ export default defineType({
       name: 'items',
       type: 'array',
       title: 'Items',
+      description: 'Each title opens to show its text. Any number can be open at once.',
       of: [
         defineArrayMember({
           name: 'accordionItem',
           type: 'object',
           title: 'Item',
           fields: [
-            titleField(),
+            titleField({description: 'The question or topic, always showing.'}),
             defineField({
               name: 'text',
               type: 'richText',
               title: 'Text',
+              description: 'Shows once the title is clicked.',
             }),
           ],
         }),

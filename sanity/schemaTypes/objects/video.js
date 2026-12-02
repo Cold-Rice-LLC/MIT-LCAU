@@ -24,6 +24,7 @@ export default defineType({
       name: 'caption',
       type: 'string',
       title: 'Caption',
+      description: 'Under the video. Optional.',
     }),
   ],
   preview: {

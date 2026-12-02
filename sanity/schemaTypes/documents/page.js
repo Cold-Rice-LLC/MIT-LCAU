@@ -46,7 +46,10 @@ export default defineType({
   title: 'Page',
   icon: DocumentIcon,
   fields: [
-    titleField(),
+    titleField({
+      description:
+        'Its name in the browser tab and in search results. The Headline shows on the page itself.',
+    }),
     defineField({
       name: 'slug',
       type: 'slug',
@@ -98,7 +101,8 @@ export default defineType({
     }),
     ...buttonsFields({
       note: 'Purple text under the introduction, like “Explore all research, exhibitions and sponsored courses.” Only shows with an introduction.',
-      links: 'Under the introduction and note, like “Visit Index”. Only show with an introduction.',
+      links:
+        'Under the introduction and note, like “Visit Index”. Only shows with an introduction.',
       hidden: hasNoIntro,
     }),
     referencesField('roleFilters', 'Role Filters', 'role', {

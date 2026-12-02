@@ -13,7 +13,7 @@ export default defineType({
   title: 'Grant',
   icon: CreditCardIcon,
   fields: [
-    titleField(),
+    titleField({description: 'The heading on its card.'}),
     excerptField({title: 'Text', description: 'Under the title on its card.', rows: 4}),
     imageField({description: 'Optional. Cropped to 3:2 around the hotspot.'}),
     defineField({

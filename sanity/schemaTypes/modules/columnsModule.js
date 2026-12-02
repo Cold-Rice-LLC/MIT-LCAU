@@ -14,14 +14,25 @@ export default defineType({
       name: 'columns',
       type: 'array',
       title: 'Columns',
+      description: 'Two or three, side by side.',
       of: [
         defineArrayMember({
           name: 'column',
           type: 'object',
           title: 'Column',
           fields: [
-            defineField({name: 'heading', type: 'string', title: 'Heading'}),
-            defineField({name: 'text', type: 'richText', title: 'Text'}),
+            defineField({
+              name: 'heading',
+              type: 'string',
+              title: 'Heading',
+              description: 'Above the column’s text. Optional.',
+            }),
+            defineField({
+              name: 'text',
+              type: 'richText',
+              title: 'Text',
+              description: 'Paragraphs, subheadings, lists and links.',
+            }),
           ],
           preview: {select: {title: 'heading'}},
         }),

@@ -25,6 +25,7 @@ export default defineType({
       name: 'type',
       type: 'reference',
       title: 'Type',
+      description: 'Shows in news lists. Posts of the same type fill each other’s More News.',
       to: [{type: 'newsType'}],
       validation: (rule) => rule.required(),
     }),

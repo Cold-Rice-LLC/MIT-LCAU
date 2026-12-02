@@ -9,12 +9,17 @@ const isPicked = ({parent}) => parent?.source === 'picked'
  * and buttons under them.
  */
 export const cardsFields = [
-  radioField('source', 'Show', {'The latest': 'latest', 'Picked by hand': 'picked'}),
+  radioField(
+    'source',
+    'Show',
+    {'The latest': 'latest', 'Picked by hand': 'picked'},
+    {description: 'The latest update on their own as new ones are published.'},
+  ),
   radioField(
     'kind',
     'Kind',
     {Research: 'research', Exhibitions: 'exhibition', Courses: 'course'},
-    {hidden: isPicked},
+    {description: 'What to show the latest of.', hidden: isPicked},
   ),
   defineField({
     name: 'label',
@@ -28,12 +33,13 @@ export const cardsFields = [
     name: 'count',
     type: 'number',
     title: 'How Many',
-    description: 'Four to a row.',
+    description: 'Up to 12, four to a row.',
     initialValue: 4,
     hidden: isPicked,
     validation: (rule) => rule.integer().min(1).max(12),
   }),
   referencesField('documents', 'Cards', ['research', 'exhibition', 'course'], {
+    description: 'Research, exhibitions or courses, in this order.',
     hidden: (context) => !isPicked(context),
   }),
   ...buttonsFields({

@@ -14,6 +14,8 @@ export default defineType({
       name: 'caption',
       type: 'string',
       title: 'Caption',
+      description:
+        'Under the image, or along the bottom of a hero slide. Optional. Cards leave it out.',
     }),
   ],
 })

@@ -14,6 +14,7 @@ export default defineType({
       name: 'title',
       type: 'string',
       title: 'Title',
+      description: 'The section’s name in the menu, like “Events”.',
       validation: (rule) => rule.required(),
     }),
     defineField({
@@ -24,7 +25,7 @@ export default defineType({
         'Where the title goes, as About goes to About LCAU. Leave empty to use the first link.',
       to: [{type: 'page'}],
     }),
-    linksField(),
+    linksField({description: 'The pages listed under the section, in this order.'}),
   ],
   preview: {
     select: {title: 'title', links: 'links'},

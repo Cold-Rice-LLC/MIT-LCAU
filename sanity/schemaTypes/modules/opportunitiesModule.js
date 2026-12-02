@@ -23,6 +23,7 @@ export default defineType({
       name: 'text',
       type: 'richText',
       title: 'Text',
+      description: 'Under the list of open opportunities, like “Employment at MIT”.',
     }),
   ],
   preview: {

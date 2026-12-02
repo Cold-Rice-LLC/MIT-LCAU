@@ -15,6 +15,7 @@ export default defineType({
       name: 'label',
       type: 'string',
       title: 'Label',
+      description: 'The link’s text.',
       validation: (rule) => rule.required(),
     }),
     ...linkTargetFields({required: true, files: true}),

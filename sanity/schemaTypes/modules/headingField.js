@@ -6,5 +6,6 @@ export const headingField = (options = {}) =>
     name: 'heading',
     type: 'string',
     title: 'Heading',
+    description: 'Above the section. Optional.',
     ...options,
   })

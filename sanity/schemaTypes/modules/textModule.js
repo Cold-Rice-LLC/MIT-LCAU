@@ -20,19 +20,28 @@ export default defineType({
       'headingStyle',
       'Heading Style',
       {'Large, centered': 'large', 'Small, over the text': 'small'},
-      {hidden: ({parent}) => !parent?.heading || parent?.size === 'large'},
+      {
+        description: 'Small suits sections of a long page, like the Privacy Statement’s.',
+        hidden: ({parent}) => !parent?.heading || parent?.size === 'large',
+      },
     ),
     defineField({
       name: 'text',
       type: 'richText',
       title: 'Text',
+      description: 'Paragraphs, subheadings, lists and links.',
       validation: (rule) => rule.required(),
     }),
     ...buttonsFields({
       note: 'Purple text under the text. Optional.',
       links: 'Under the text and note, like “Inquire”.',
     }),
-    radioField('size', 'Size', {Regular: 'regular', Large: 'large'}),
+    radioField(
+      'size',
+      'Size',
+      {Regular: 'regular', Large: 'large'},
+      {description: 'Large text spans more of the page, like the About page’s Mission.'},
+    ),
   ],
   preview: {
     select: {heading: 'heading', text: 'text'},

@@ -25,7 +25,9 @@ export default defineType({
     // The Index is /research/all, and exhibitions are under /research/exhibitions
     slugField({reserved: ['all', 'exhibitions']}),
     subtitleField(),
-    yearField(),
+    yearField({
+      description: 'Under the title, on its cards, and what it’s sorted by, newest first.',
+    }),
     ...classificationFields(),
     excerptField(),
     imageField(),

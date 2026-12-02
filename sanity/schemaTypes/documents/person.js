@@ -16,6 +16,7 @@ export default defineType({
       name: 'name',
       type: 'string',
       title: 'Name',
+      description: 'As it shows on their card and page.',
       validation: (rule) => rule.required(),
     }),
     defineField({
@@ -53,6 +54,8 @@ export default defineType({
       name: 'bio',
       type: 'richText',
       title: 'Bio',
+      description:
+        'On their page. Its start describes them in search results, unless SEO says otherwise.',
     }),
     defineField({
       name: 'contact',

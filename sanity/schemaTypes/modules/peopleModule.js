@@ -18,11 +18,20 @@ export default defineType({
   icon: UsersIcon,
   fields: [
     headingField(),
-    radioField('display', 'Display', {Grid: 'grid', 'Role tabs': 'tabs'}),
+    radioField(
+      'display',
+      'Display',
+      {Grid: 'grid', 'Role tabs': 'tabs'},
+      {
+        description:
+          'Grid: everyone with a role, or people picked by hand. Role tabs: a tab per role, each with its first four people, A–Z.',
+      },
+    ),
     defineField({
       name: 'text',
       type: 'richText',
       title: 'Text',
+      description: 'Above the grid. Optional.',
       hidden: ({parent}) => isTabs(parent),
     }),
     defineField({
@@ -34,6 +43,7 @@ export default defineType({
       hidden: ({parent}) => isTabs(parent),
     }),
     referencesField('people', 'People', 'person', {
+      description: 'In this order.',
       hidden: ({parent}) => isTabs(parent) || Boolean(parent?.role),
     }),
     ...buttonsFields({

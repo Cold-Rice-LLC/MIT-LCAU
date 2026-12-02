@@ -13,19 +13,22 @@ export default defineType({
       name: 'link',
       type: 'navLink',
       title: 'Link',
+      description: 'The large text, and where it goes.',
       validation: (rule) => rule.required(),
     }),
     defineField({
       name: 'description',
       type: 'text',
       title: 'Description',
+      description: 'On desktop, shows on the right while the link is hovered.',
       rows: 3,
     }),
     defineField({
       name: 'image',
       type: 'image',
       title: 'Image',
-      description: 'Cropped to 3:2 around the hotspot.',
+      description:
+        'On desktop, shows beside the link while it’s hovered. Cropped to 3:2 around the hotspot.',
       options: {hotspot: true},
     }),
   ],

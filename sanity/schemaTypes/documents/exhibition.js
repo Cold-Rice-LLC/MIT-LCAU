@@ -28,6 +28,7 @@ export default defineType({
       name: 'startDate',
       type: 'date',
       title: 'Opens',
+      description: 'What it’s sorted by in the Index.',
       fieldset: 'when',
       validation: (rule) => rule.required(),
     }),
@@ -35,6 +36,7 @@ export default defineType({
       name: 'endDate',
       type: 'date',
       title: 'Closes',
+      description: 'Optional.',
       fieldset: 'when',
       validation: (rule) =>
         rule.custom((end, {document}) =>
@@ -55,6 +57,7 @@ export default defineType({
       name: 'location',
       type: 'string',
       title: 'Location',
+      description: 'Under the dates at the top of the page.',
       fieldset: 'when',
     }),
     ...classificationFields(),
