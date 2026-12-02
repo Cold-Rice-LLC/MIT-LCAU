@@ -61,7 +61,7 @@ A document that's never been published doesn't exist on the site at all: lists, 
 
 ### Previewing before you publish
 
-To see unpublished changes on the site, open the menu beside **Publish** and choose **Open preview**. The page opens in a new tab with your changes, under a black bar that says "Preview: showing unpublished changes". **Exit preview** in the bar goes to the published page. Reload the preview to see newer changes.
+To see unpublished changes on the site, open the menu beside **Publish** and choose **Open preview**. The page opens in a new tab with your changes, under a yellow bar that says "Preview: showing unpublished changes". **Exit preview** in the bar goes to the published page. Reload the preview to see newer changes.
 
 The preview's address works for anyone, so you can send it to someone to review. Its links lead out of preview, back to the published site. Search results in preview are from the published site. A document needs a slug before it can be previewed; a grant previews on the Grants page, and Site Settings on the homepage.
 

@@ -14,7 +14,7 @@
 </script>
 
 <aside
-	class="fixed inset-x-0 bottom-0 z-[60] flex justify-between gap-sm bg-black px-xs py-xs text-body text-white"
+	class="fixed inset-x-0 bottom-0 z-[60] flex justify-between gap-sm bg-yellow-300 px-xs py-xs text-body text-black"
 >
 	<p>Preview: showing unpublished changes</p>
 	<a href={exitHref} data-sveltekit-reload class="underline">Exit preview</a>
