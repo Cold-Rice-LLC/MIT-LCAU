@@ -166,7 +166,7 @@ Their research and courses list on their page on their own: add the person to a 
 - **Excerpt** for the homepage card, which shows the date when it's empty, and **Image**.
 - **Content**, its modules, e.g. a Video module for the recording afterwards.
 - **Related Events** at the bottom of its page. Left empty, the next upcoming events show.
-- **Related Exhibition**, if it's part of one, e.g. its opening.
+- **Related Exhibition**, if it's part of one, e.g. its opening. Its card shows under the event's content.
 
 An event is **upcoming** until it ends (with no end time, until the end of its day), then **past**, by itself: once it's over, the RSVP button disappears, Attendance reads "This event has ended.", and the menu shows it under Past Events instead of Upcoming.
 

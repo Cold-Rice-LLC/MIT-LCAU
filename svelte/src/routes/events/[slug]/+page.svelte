@@ -3,6 +3,7 @@
 	import EventCard from '#lib/components/EventCard.svelte';
 	import EventFacts from '#lib/components/EventFacts.svelte';
 	import Fact from '#lib/components/Fact.svelte';
+	import ResearchSection from '#lib/components/ResearchSection.svelte';
 	import Section from '#lib/components/Section.svelte';
 	import Tag from '#lib/components/Tag.svelte';
 	import Modules from '#lib/components/modules/Modules.svelte';
@@ -49,6 +50,8 @@
 </header>
 
 <Modules modules={event.modules} />
+
+<ResearchSection heading="Related Exhibition" items={[event.exhibition].filter(Boolean)} />
 
 {#if event.related?.length}
 	<Section heading="Related Events">

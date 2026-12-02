@@ -83,7 +83,8 @@ export default defineType({
       name: 'exhibition',
       type: 'reference',
       title: 'Related Exhibition',
-      description: 'The exhibition this event is part of, like its opening. Optional.',
+      description:
+        'The exhibition this event is part of, like its opening: a card under the event’s content. Optional.',
       to: [{type: 'exhibition'}],
       options: {disableNew: true},
     }),
