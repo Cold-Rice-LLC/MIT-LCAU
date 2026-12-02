@@ -95,8 +95,32 @@ export const researchCard = `
 	${linkTo}
 `;
 
+// Filter for the grants with somewhere to link to. Those that have closed
+// are left out after, in Cambridge's day (see isOpen).
+export const listedGrants = `_type == "grant" && defined(url)`;
+
+// Newest first
+export const latestGrants = `order(date desc, _createdAt desc)`;
+
+// What a grant's Card shows. It has no page, so it links to its URL.
+export const grantCard = `
+	_id,
+	_type,
+	title,
+	excerpt,
+	date,
+	closesOn,
+	image{ ${imageFields} },
+	"link": { "linkType": "external", "externalUrl": url }
+`;
+
 // Filter for all of those, which the homepage's feed shows
-export const listedFeed = `(${listedEvents}) || (${listedNews}) || (${listedResearch})`;
+export const listedFeed = `
+	(${listedEvents})
+	|| (${listedNews})
+	|| (${listedResearch})
+	|| (${listedGrants})
+`;
 
 // What ResearchRow shows
 export const researchRow = `${researchCard}, "themes": themes[]->title, "fields": fields[]->title`;
@@ -129,8 +153,8 @@ const cardsFields = (page) => `
 `;
 
 /**
- * GROQ projection for each module in a modules field, by type. People
- * and opportunities are queried here, so the modules need nothing more.
+ * GROQ projection for each module in a modules field, by type. People,
+ * opportunities and grants are queried here, so the modules need nothing more.
  */
 export const modulesFields = `
 	_key,
@@ -174,7 +198,7 @@ export const modulesFields = `
 	_type == "accordionModule" => { items[]{ _key, title, ${text} } },
 	_type == "namesModule" => { names[]{ ${portableTextFields} } },
 	_type == "openCallsModule" => {
-		calls[]{ _key, title, text, image{ ${imageFields} }, url, closesOn }
+		"grants": *[${listedGrants}] | ${latestGrants}{ ${grantCard} }
 	},
 	_type == "peopleModule" => {
 		display,

@@ -13,7 +13,7 @@ const dayOf = ({ _type, start, date, startDate, year, _createdAt }, today) => {
 };
 
 /**
- * `items`, documents of the Studio's feedTypes, in the order the homepage
+ * `items`, documents of the Studio's feedTypes (grants by their Posted On), in the order the homepage
  * shows them: events that aren't over and exhibitions yet to open, soonest
  * first, then the rest, latest first.
  */

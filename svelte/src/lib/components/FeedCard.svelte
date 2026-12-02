@@ -6,15 +6,21 @@
 
 	/**
 	 * One of the homepage's cards, large, in its type's colour: an event, a
-	 * news post, or a research project, exhibition or course (queried with
-	 * fetchCards). An event with no excerpt has its date instead.
+	 * news post, a grant, or a research project, exhibition or course
+	 * (queried with fetchCards). An event with no excerpt has its date
+	 * instead. A grant opens its site in a new tab.
 	 */
 	let { item } = $props();
 
 	let card = $derived(
 		{
 			event: { tag: 'Event', class: 'bg-orange', meta: formatWhen(item.start, item.end) },
-			news: { tag: 'News', class: 'bg-brown', meta: formatDate(item.date) }
+			news: { tag: 'News', class: 'bg-brown', meta: formatDate(item.date) },
+			grant: {
+				tag: 'Grant',
+				class: 'bg-blue',
+				meta: item.closesOn && `Closes ${formatDate(item.closesOn)}`
+			}
 		}[item._type]
 	);
 </script>

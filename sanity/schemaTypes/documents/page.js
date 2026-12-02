@@ -75,7 +75,7 @@ export default defineType({
     }),
     referencesField('featured', 'Featured', feedTypes, {
       description:
-        'First in the cards under the hero, in this order. The latest events, news, research, exhibitions and courses follow, up to 24 cards in all.',
+        'First in the cards under the hero, in this order. The latest events, news, research, exhibitions, courses and open grants follow, up to 24 cards in all.',
       hidden: (context) => !isHomepage(context),
     }),
     defineField({

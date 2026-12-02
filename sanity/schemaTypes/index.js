@@ -5,6 +5,7 @@ import educationPage from './documents/educationPage'
 import event from './documents/event'
 import eventType from './documents/eventType'
 import exhibition from './documents/exhibition'
+import grant from './documents/grant'
 import news from './documents/news'
 import newsType from './documents/newsType'
 import opportunity from './documents/opportunity'
@@ -42,6 +43,7 @@ export const schemaTypes = [
   newsType,
   opportunity,
   caseStudy,
+  grant,
   // Objects
   exploreLink,
   figure,

@@ -1,6 +1,13 @@
 import { client } from '#lib/sanity/client.js';
 import { imageFields } from '#lib/sanity/images.js';
-import { eventCard, linkTo, newsRow, personCard, researchRow } from '#lib/sanity/modules.js';
+import {
+	eventCard,
+	grantCard,
+	linkTo,
+	newsRow,
+	personCard,
+	researchRow
+} from '#lib/sanity/modules.js';
 
 // A document with its own page that shows as a PageRow. Pages have no
 // excerpt or image of their own, so theirs come from what's on them.
@@ -32,6 +39,7 @@ export const fetchCards = async (ids) => {
 			_type == "news" => { ${newsRow} },
 			_type in ["research", "exhibition", "course"] => { ${researchRow} },
 			_type == "person" => { ${personCard} },
+			_type == "grant" => { ${grantCard} },
 			_type in ["page", "educationPage", "opportunity", "caseStudy"] => { ${pageRow} }
 		}`,
 		{ ids }

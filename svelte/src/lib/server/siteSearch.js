@@ -1,5 +1,6 @@
 import { dev } from '$app/environment';
 import { hasEnded } from '#lib/events.js';
+import { isOpen } from '#lib/grants.js';
 import { fetchCards } from '#lib/sanity/cards.js';
 import { client } from '#lib/sanity/client.js';
 import { listedFeed } from '#lib/sanity/modules.js';
@@ -20,6 +21,7 @@ const listed = `
 // first, then the latest, which is how equal matches stay.
 const indexQuery = `*[${listed}]{
 	_id,
+	closesOn,
 	"title": coalesce(title, name),
 	"date": coalesce(start, date, startDate, string(year), postedOn),
 	"summary": [
@@ -62,8 +64,9 @@ const allWords = (texts) => new Set(wordsOf([texts].flat(Infinity).filter(Boolea
 
 const loadIndex = async () => {
 	const docs = await client.fetch(indexQuery);
-	return docs.map(({ _id, title, summary, body }) => ({
+	return docs.map(({ _id, closesOn, title, summary, body }) => ({
 		_id,
+		closesOn,
 		title,
 		words: [title, summary, body].map(allWords)
 	}));
@@ -87,6 +90,7 @@ const menuParent = (doc, now) => {
 	if (doc._type === 'event') return hasEnded(doc, now) ? '/events/all' : '/events';
 	if (doc._type === 'research' || doc._type === 'exhibition') return '/research/all';
 	if (doc._type === 'caseStudy') return '/collaborations/case-studies';
+	if (doc._type === 'grant') return '/grants';
 };
 
 /**
@@ -96,9 +100,11 @@ const menuParent = (doc, now) => {
 export const searchSite = async (url) => {
 	const query = (url.searchParams.get('q') ?? '').trim();
 	const { page, start, end } = pageRange(url, PAGE_SIZE);
-	const matches = query ? rankedSearch(await getIndex(), query) : [];
-
 	const now = new Date();
+	// Less the grants that have closed
+	const index = query ? (await getIndex()).filter((doc) => isOpen(doc, now)) : [];
+	const matches = rankedSearch(index, query);
+
 	const results = await fetchCards(matches.slice(start, end).map(({ _id }) => _id));
 	return {
 		query,

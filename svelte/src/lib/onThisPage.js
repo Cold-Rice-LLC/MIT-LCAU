@@ -1,4 +1,4 @@
-import { dayKey } from '#lib/events.js';
+import { isOpen } from '#lib/grants.js';
 import { labelSlug } from '#lib/url.js';
 
 /**
@@ -23,19 +23,16 @@ const onThisPageLinks = (modules) =>
 		.filter((module) => module.id && !module.hideOnThisPage)
 		.map(({ id, heading, onThisPageLabel }) => ({ id, label: onThisPageLabel || heading }));
 
-/** `modules` without the open calls that have closed, or any module left with none. */
-const withOpenCalls = (modules) => {
-	const today = dayKey(new Date());
+/** `modules` without the grants that have closed, or an Open Calls module left with none. */
+const withOpenGrants = (modules) => {
+	const now = new Date();
 	return (modules ?? [])
 		.map((module) =>
 			module._type === 'openCallsModule'
-				? {
-						...module,
-						calls: (module.calls ?? []).filter(({ closesOn }) => !closesOn || closesOn >= today)
-					}
+				? { ...module, grants: module.grants.filter((grant) => isOpen(grant, now)) }
 				: module
 		)
-		.filter(({ calls }) => !calls || calls.length);
+		.filter(({ grants }) => !grants || grants.length);
 };
 
 /**
@@ -45,7 +42,7 @@ const withOpenCalls = (modules) => {
  */
 export const pageSections = (page) => {
 	const { onThisPage, intro, introLabel } = page;
-	const modules = withOpenCalls(page.modules);
+	const modules = withOpenGrants(page.modules);
 	const listsIntro = onThisPage && introLabel && intro?.length;
 	const sections = withIds(listsIntro ? [{ heading: introLabel }, ...modules] : modules);
 	return {
