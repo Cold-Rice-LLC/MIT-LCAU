@@ -2,6 +2,7 @@ import {defineConfig} from 'sanity'
 import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {media} from 'sanity-plugin-media'
+import {guideTool} from './guide'
 import {schemaTypes} from './schemaTypes'
 import {isLandingPage} from './landingPages'
 import {myStructure} from './myStructure'
@@ -19,6 +20,7 @@ export default defineConfig({
   dataset: 'production',
 
   plugins: [structureTool({structure: myStructure}), media(), visionTool()],
+  tools: (prev) => [...prev, guideTool()],
 
   schema: {
     types: schemaTypes,
