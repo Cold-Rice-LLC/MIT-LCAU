@@ -1,9 +1,10 @@
 import {defineField, defineType} from 'sanity'
 
 /**
- * How a page shows in search results and when shared. Every field is
- * optional: the site fills in what's left empty from the page itself (its
- * title), or else from Site Settings.
+ * How a page shows in search results and when shared. Its title is always
+ * its own, followed by Site Settings' Site Title. Every field is optional:
+ * the site fills in what's left empty from the page itself, or else from
+ * Site Settings.
  */
 export default defineType({
   name: 'seo',
@@ -11,15 +12,6 @@ export default defineType({
   title: 'SEO',
   options: {collapsible: true, collapsed: true},
   fields: [
-    defineField({
-      name: 'title',
-      type: 'string',
-      title: 'Title',
-      description:
-        'Replaces the page’s title in search results and shares. The site title follows it.',
-      validation: (rule) =>
-        rule.max(60).warning('Search results cut titles off at about 60 characters.'),
-    }),
     defineField({
       name: 'description',
       type: 'text',

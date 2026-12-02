@@ -327,9 +327,8 @@ The site's search finds people, events, research, exhibitions, courses, news, ed
 
 ### SEO
 
-The **SEO** section at the bottom of most documents sets how a page shows in search engines and when shared. Every field is optional:
+The **SEO** section at the bottom of most documents sets how a page shows in search engines and when shared. Its title there is always the page's own title, followed by the Site Title from Site Settings. Both fields are optional:
 
-- **Title** replaces the page's title in results and shares, e.g. a shorter one. Keep it under about 60 characters; the site title follows it.
 - **Description** is the summary under the title in results. Keep it under about 160 characters. Left empty, the page's excerpt is used, or else Site Settings' Meta Description.
 - **Share Image** is the image when the page is shared, cropped to 1200 × 630. Left empty, the page's image is used, or else Site Settings' Share Image.
 
