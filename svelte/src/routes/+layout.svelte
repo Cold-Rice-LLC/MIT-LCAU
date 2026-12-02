@@ -5,7 +5,6 @@
 	import { onMount } from 'svelte';
 	import { beforeNavigate } from '$app/navigation';
 	import { page } from '$app/state';
-	import favicon from '#lib/assets/favicon.svg';
 	import { openSearch, opensSearch } from '#lib/searchOverlay.js';
 	import { keepFonts } from '#lib/fonts.js';
 	import Logo from '#lib/components/Logo.svelte';
@@ -48,10 +47,6 @@
 		}
 	});
 </script>
-
-<svelte:head>
-	<link rel="icon" href={favicon} />
-</svelte:head>
 
 <Seo defaults={data.seo} />
 
