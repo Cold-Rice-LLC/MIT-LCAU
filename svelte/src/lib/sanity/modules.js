@@ -161,7 +161,7 @@ export const modulesFields = `
 	_type,
 	heading,
 	onThisPageLabel,
-	hideOnThisPage,
+	listOnThisPage,
 	_type == "textModule" => {
 		size,
 		"smallHeading": headingStyle == "small" && size != "large",

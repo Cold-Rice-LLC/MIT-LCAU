@@ -96,7 +96,7 @@ Pages and most documents are built from **modules** in their **Content** field: 
 
 ### "On this page"
 
-Documents with modules have a **Show "On this page"** switch. When it's on, the page lists links to its sections under the logo, one for each module with a heading. Each module then has two extra fields at the bottom: an **"On this page" Label**, to call it something shorter there, and **Hide from "On this page"**. A page with an Introduction can list it too, under its **Introduction's "On this page" Label**.
+Documents with modules have a **Show "On this page"** switch. When it's on, the page lists links to its sections under the logo. Each module then has a **List in "On this page"** switch at the bottom, on to start, and while it's on, an **"On this page" Label** to call it something shorter there. Left empty, the label is the module's heading; a module with neither isn't listed, so give a heading-less module like an opening gallery a label (e.g. "Overview"), or turn its switch off. A page with an Introduction can list it too, under its **Introduction's "On this page" Label**.
 
 ### Buttons and Notes
 
@@ -129,7 +129,7 @@ Each landing page sits at the top of its section in the Content list. What they 
 **Pages → All other pages** holds one-off pages like About, Mission or the Privacy Statement, at `/` plus their slug. A page has:
 
 - **Headline**, the large heading at the top, e.g. "About LCAU", and a **Subtitle** under it, e.g. "Last updated on October 14, 2026". Both are optional.
-- **Introduction**, the large text under the headline, with its Note and Buttons.
+- **Introduction**, the large text under the headline, with its Note and Buttons under it. The Note and Buttons only show on the site when there's an Introduction.
 - **Content**, its modules.
 
 A new page doesn't appear in the menu until it's added there, in [Site Settings](#13-site-settings-menu-footer-and-sharing).
@@ -241,7 +241,7 @@ Turning **Open** off takes it out of the list, but keeps its page, so links to i
 
 ## 12. Modules
 
-Every module has an optional **Heading**. With "On this page" on, every module with a heading is listed there (see [section 2](#on-this-page)).
+Every module has an optional **Heading**. With "On this page" on, every module with a heading or a label is listed there unless its switch is off (see [section 2](#on-this-page)).
 
 | Module             | What it shows                                                                                                                                                                                                                                                               |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -345,6 +345,7 @@ The **SEO** section at the bottom of most documents sets how a page shows in sea
 | A person on a role's page          | Do they have that role? Is the role among the page's Role Filters or the People module's roles?                    |
 | A project on someone's page        | Is the person in the project's (or course's) **People** field?                                                     |
 | A filter button                    | Filters with nothing in them yet are left out. Is it in the landing page's filters list, if that list isn't empty? |
-| A section under "On this page"     | Is "On this page" on? Does the module have a heading or a label, with **Hide from "On this page"** off?            |
+| A section under "On this page"     | Is "On this page" on? Is the module's **List in "On this page"** on, and does it have a heading or a label?        |
 | An image's alt text                | It's set in the **Media** tab, once per image.                                                                     |
 | A link                             | Is its Link Type set, and does the page it points to have a slug and exist on the site (not a grant)?              |
+| An introduction's Note or Buttons  | Does the Introduction have text? They only show under one.                                                         |

@@ -4,7 +4,7 @@
 
 	/**
 	 * The headline, subtitle and intro at the top of a page, centred, with
-	 * any note and buttons under them. Without a headline, the title is the
+	 * any note and buttons under the intro, which they need. Without a headline, the title is the
 	 * page's h1 for screen readers alone. A subtitle has a little more room
 	 * under it before the first module. `introId` is for links to it.
 	 */
@@ -31,6 +31,6 @@
 			value={intro}
 			class={['text-h3 lg:col-span-7 lg:col-start-2', headline && 'mt-2xl lg:mt-[12rem]']}
 		/>
+		<Buttons {note} {links} class="mt-lg lg:col-span-7 lg:col-start-2 lg:mt-xl" />
 	{/if}
-	<Buttons {note} {links} class="mt-lg lg:col-span-7 lg:col-start-2 lg:mt-xl" />
 </header>

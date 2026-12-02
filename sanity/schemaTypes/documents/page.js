@@ -97,8 +97,8 @@ export default defineType({
       hidden: hasNoIntro,
     }),
     ...buttonsFields({
-      note: 'Purple text under the introduction, like “Explore all research, exhibitions and sponsored courses.”',
-      links: 'Under the introduction and note, like “Visit Index”.',
+      note: 'Purple text under the introduction, like “Explore all research, exhibitions and sponsored courses.” Only shows with an introduction.',
+      links: 'Under the introduction and note, like “Visit Index”. Only show with an introduction.',
       hidden: hasNoIntro,
     }),
     referencesField('roleFilters', 'Role Filters', 'role', {

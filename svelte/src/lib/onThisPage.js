@@ -17,10 +17,10 @@ const withIds = (modules) => {
 	});
 };
 
-/** The "On this page" links to `modules` (see withIds), less those hidden in the Studio. */
+/** The "On this page" links to `modules` (see withIds), less those not listed in the Studio. */
 const onThisPageLinks = (modules) =>
 	modules
-		.filter((module) => module.id && !module.hideOnThisPage)
+		.filter((module) => module.id && module.listOnThisPage !== false)
 		.map(({ id, heading, onThisPageLabel }) => ({ id, label: onThisPageLabel || heading }));
 
 /** `modules` without the grants that have closed, or an Open Calls module left with none. */
