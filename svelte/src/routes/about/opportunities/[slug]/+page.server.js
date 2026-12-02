@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { portableTextFields } from '#lib/sanity/links.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';
 

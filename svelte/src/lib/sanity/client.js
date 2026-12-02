@@ -2,7 +2,11 @@ import { dev } from '$app/environment';
 import { createClient } from '@sanity/client';
 import { createImageUrlBuilder } from '@sanity/image-url';
 
-export const client = createClient({
+/**
+ * Sanity's client, for image URLs here and published content. Loads fetch
+ * through #lib/server/sanity.js instead, which reads drafts in preview.
+ */
+export const sanity = createClient({
 	projectId: 'ztsecwdy',
 	dataset: 'production',
 	apiVersion: '2026-10-20',
@@ -10,7 +14,7 @@ export const client = createClient({
 	useCdn: !dev
 });
 
-const builder = createImageUrlBuilder(client);
+const builder = createImageUrlBuilder(sanity);
 
 export const urlFor = (source) => {
 	return builder.image(source);

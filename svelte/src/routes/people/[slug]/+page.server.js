@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { imageFields } from '#lib/sanity/images.js';
 import { linkFields, portableTextFields } from '#lib/sanity/links.js';
 import { latestResearch, listedResearch, researchCard } from '#lib/sanity/modules.js';

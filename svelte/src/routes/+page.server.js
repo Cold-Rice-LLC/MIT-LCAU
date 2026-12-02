@@ -1,7 +1,7 @@
 import { sortFeed } from '#lib/feed.js';
 import { isOpen } from '#lib/grants.js';
 import { fetchCards } from '#lib/sanity/cards.js';
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { imageFields } from '#lib/sanity/images.js';
 import { listedFeed } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';

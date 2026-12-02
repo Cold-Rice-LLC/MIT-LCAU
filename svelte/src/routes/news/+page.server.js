@@ -1,4 +1,4 @@
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { listedNews, newsCard, newsRow } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';
 import { pageRange, paging } from '#lib/url.js';

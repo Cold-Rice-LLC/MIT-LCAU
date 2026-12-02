@@ -2,7 +2,7 @@ import { dev } from '$app/environment';
 import { hasEnded } from '#lib/events.js';
 import { isOpen } from '#lib/grants.js';
 import { fetchCards } from '#lib/sanity/cards.js';
-import { client } from '#lib/sanity/client.js';
+import { sanity } from '#lib/sanity/client.js';
 import { listedFeed } from '#lib/sanity/modules.js';
 import { rankedSearch, wordsOf } from '#lib/search.js';
 import { pageRange, paging } from '#lib/url.js';
@@ -62,8 +62,10 @@ const indexQuery = `*[${listed}]{
 
 const allWords = (texts) => new Set(wordsOf([texts].flat(Infinity).filter(Boolean).join(' ')));
 
+// Always published, as the index is shared by every search for a minute,
+// previews included
 const loadIndex = async () => {
-	const docs = await client.fetch(indexQuery);
+	const docs = await sanity.fetch(indexQuery);
 	return docs.map(({ _id, closesOn, title, summary, body }) => ({
 		_id,
 		closesOn,

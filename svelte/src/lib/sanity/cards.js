@@ -1,4 +1,4 @@
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { imageFields } from '#lib/sanity/images.js';
 import {
 	eventCard,

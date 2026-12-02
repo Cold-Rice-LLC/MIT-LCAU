@@ -1,8 +1,8 @@
-import { client } from '#lib/sanity/client.js';
+import { client, isPreview } from '#lib/server/sanity.js';
 import { imageFields } from '#lib/sanity/images.js';
 import { internalFields, linkFields, portableTextFields } from '#lib/sanity/links.js';
 
-export async function load() {
+export async function load({ url }) {
 	const settings = await client.fetch(`
 		*[_id == "siteSettings"][0]{
 			siteTitle,
@@ -32,6 +32,9 @@ export async function load() {
 	`);
 
 	return {
+		// Draft preview, for its banner. Read from `url`, so leaving
+		// preview reruns this load and the banner goes.
+		preview: isPreview(url),
 		// What pages fall back to for their head tags
 		seo: {
 			siteTitle: settings?.siteTitle,

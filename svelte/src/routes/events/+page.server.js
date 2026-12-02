@@ -1,4 +1,4 @@
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { dayKey, daysOf, hasEnded } from '#lib/events.js';
 import { eventCard, linkTo, listedEvents } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';

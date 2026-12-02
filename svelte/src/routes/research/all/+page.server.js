@@ -1,4 +1,4 @@
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { filterLabels, latestResearch, listedResearch, researchRow } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';
 

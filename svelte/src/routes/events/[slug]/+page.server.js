@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { hasEnded } from '#lib/events.js';
 import { eventCard, listedEvents, modulesFields } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';

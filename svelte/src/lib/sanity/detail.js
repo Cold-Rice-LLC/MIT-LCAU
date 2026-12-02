@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { pageSections } from '#lib/onThisPage.js';
-import { client } from '#lib/sanity/client.js';
+import { client } from '#lib/server/sanity.js';
 import { modulesFields } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';
 

@@ -14,6 +14,7 @@
 	import HomeHero from '#lib/components/layout/HomeHero.svelte';
 	import MobileMenu from '#lib/components/layout/MobileMenu.svelte';
 	import MobileOnThisPage from '#lib/components/layout/MobileOnThisPage.svelte';
+	import PreviewBanner from '#lib/components/layout/PreviewBanner.svelte';
 	import Seo from '#lib/components/layout/Seo.svelte';
 	import SearchOverlay from '#lib/components/layout/SearchOverlay.svelte';
 	import Sidebar from '#lib/components/layout/Sidebar.svelte';
@@ -96,4 +97,8 @@
 
 {#if page.state.search}
 	<SearchOverlay search={page.state.search} />
+{/if}
+
+{#if data.preview}
+	<PreviewBanner />
 {/if}
