@@ -388,7 +388,7 @@ With its image **above** the text:
 
 A YouTube or Vimeo video the full width of the page, like a lecture's recording.
 
-![A Video module on an event](/static/guide/module-video.jpg)
+![A Video module with a poster, on an education page](/static/guide/module-video.jpg)
 
 ### Gallery
 

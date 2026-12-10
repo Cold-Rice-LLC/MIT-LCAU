@@ -168,7 +168,6 @@ const shots = [
     name: 'opportunity-page',
     path: '/about/opportunities/guide-example-opportunity',
     preview: true,
-    hide: 'nav .panel', // its breadcrumb reads Grants in preview
     frame: `$('main header')`,
     marks: [
       [`$('main header h1')`, 1],
@@ -179,7 +178,6 @@ const shots = [
     name: 'opportunity-body',
     path: '/about/opportunities/guide-example-opportunity',
     preview: true,
-    hide: 'nav .panel', // its breadcrumb reads Grants in preview
     frame: `$('main .rich-text').parentElement`,
     marks: [
       [`$('main .rich-text')`, 1],
@@ -253,7 +251,8 @@ const shots = [
   ),
   module('module-text-media', '/about', 1, 'Text and Media'),
   module('module-text-media-cards', '/grants', 1, 'Text and Media, with cards'),
-  module('module-video', '/events/future-suburbia', 3, 'Video'),
+  // One with a poster: a player wouldn't load in this automated Chrome
+  module('module-video', '/education/spurs', 3, 'Video'),
   module('module-gallery', '/about', 0, 'Gallery, carousel'),
   {...module('module-gallery-grid', '/guide-examples', 1, 'Gallery, grid'), preview: true},
   {
@@ -388,10 +387,6 @@ for (const shot of shots.filter(({name}) => !only.length || only.includes(name))
     await run(HELPERS)
     // Preview's yellow bar isn't part of the page being shown
     if (shot.preview) await run(`document.querySelector('aside.bg-yellow-300')?.remove()`)
-    if (shot.hide)
-      await run(
-        `document.querySelectorAll(${JSON.stringify(shot.hide)}).forEach((el) => (el.style.visibility = 'hidden'))`,
-      )
     // Through the page and back, so lazy images load
     await run(`(async () => {
       for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 100)); }
@@ -410,7 +405,9 @@ for (const shot of shots.filter(({name}) => !only.length || only.includes(name))
     const target = shot.scrollTo
       ? `__box(__list(${shot.scrollTo}))`
       : `__box(__list(${shot.frame}))`
-    await run(`scrollTo(0, Math.max(0, ${target}.top - ${margin}))`)
+    // Clear of the menu, which stays at the top of the window
+    const menu = await run(`$('nav .panel')?.getBoundingClientRect().bottom ?? 0`)
+    await run(`scrollTo(0, Math.max(0, ${target}.top - ${margin} - ${menu}))`)
     await sleep(600)
     if (shot.hover) {
       // Over its middle, or an empty corner so no link lights up
