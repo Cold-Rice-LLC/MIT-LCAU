@@ -1,10 +1,17 @@
 import { loadDetail } from '#lib/sanity/detail.js';
-import { latestResearch, listedResearch, researchCard } from '#lib/sanity/modules.js';
+import {
+	eventsNaming,
+	latestResearch,
+	listedResearch,
+	newsNaming,
+	researchCard
+} from '#lib/sanity/modules.js';
 
 /**
  * A research project, by slug, with four related: those picked in the
- * Studio, or else the latest, starting with any that share a theme. It
- * sits under the Index in the menu.
+ * Studio, or else the latest, starting with any that share a theme; and
+ * the newest four events and news posts that name it. It sits under the
+ * Index in the menu.
  */
 export async function load({ params }) {
 	const related = `*[${listedResearch} && _type == "research" && _id != ^._id]`;
@@ -16,7 +23,9 @@ export async function load({ params }) {
 			"picked": (relatedResearch[]->)[${listedResearch}]{ ${researchCard} },
 			"sameTheme": ${related}[count((themes[]._ref)[@ in ^.^.themes[]._ref]) > 0]
 				| ${latestResearch}[0...4]{ ${researchCard} },
-			"latest": ${related} | ${latestResearch}[0...8]{ ${researchCard} }
+			"latest": ${related} | ${latestResearch}[0...8]{ ${researchCard} },
+			"events": ${eventsNaming('research')},
+			"news": ${newsNaming('research')}
 		`
 	);
 

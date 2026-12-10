@@ -1,6 +1,8 @@
 <script>
 	import AppLink from '#lib/components/AppLink.svelte';
+	import EventSection from '#lib/components/EventSection.svelte';
 	import ImageFrame from '#lib/components/ImageFrame.svelte';
+	import NewsSection from '#lib/components/NewsSection.svelte';
 	import ResearchSection from '#lib/components/ResearchSection.svelte';
 	import RichText from '#lib/components/RichText.svelte';
 	import Tags from '#lib/components/Tags.svelte';
@@ -53,6 +55,9 @@
 
 <ResearchSection heading="Related Research" items={person.research} />
 <ResearchSection heading="Related Courses" items={person.courses} />
+<ResearchSection heading="Related Exhibitions" items={person.exhibitions} />
+<EventSection heading="Related Events" events={person.events} />
+<NewsSection heading="Related News" posts={person.news} />
 
 <style>
 	@reference '../../layout.css';

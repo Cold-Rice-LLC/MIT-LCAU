@@ -79,6 +79,13 @@ export default defineType({
     }),
     imageField(),
     modulesField(),
+    referencesField('people', 'People', 'person', {
+      description:
+        'Speakers and hosts: under the event, and it’s listed under Events on each person’s page.',
+    }),
+    referencesField('research', 'Related Research', 'research', {
+      description: 'Under the event, and it’s listed under Events on each project’s page.',
+    }),
     referencesField('relatedEvents', 'Related Events', 'event', {
       description: 'Leave empty to show the next upcoming events.',
     }),

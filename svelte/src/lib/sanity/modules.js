@@ -39,6 +39,22 @@ export const eventCard = `
 	${linkTo}
 `;
 
+/**
+ * GROQ for the related cards a page lists: the people, research or events
+ * a document picked in `field`, in its order, each with a page.
+ */
+export const pickedPeople = (field) => `(${field}[]->)[defined(slug.current)]{ ${personCard} }`;
+export const pickedEvents = (field) => `(${field}[]->)[${listedEvents}]{ ${eventCard} }`;
+
+/**
+ * GROQ for the newest four events or news posts that picked the document
+ * being queried in their `field`, for its page's Related Events or News.
+ */
+export const eventsNaming = (field) =>
+	`*[${listedEvents} && ^._id in ${field}[]._ref] | order(start desc)[0...4]{ ${eventCard} }`;
+export const newsNaming = (field) =>
+	`*[${listedNews} && ^._id in ${field}[]._ref] | order(date desc, _createdAt desc)[0...4]{ ${newsCard} }`;
+
 // Filter for the news posts that have a page to list: a slug and a date
 export const listedNews = `_type == "news" && defined(slug.current) && defined(date)`;
 

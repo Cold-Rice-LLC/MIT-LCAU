@@ -1,10 +1,11 @@
 <script>
 	import AppLink from '#lib/components/AppLink.svelte';
-	import EventCard from '#lib/components/EventCard.svelte';
 	import EventFacts from '#lib/components/EventFacts.svelte';
+	import EventSection from '#lib/components/EventSection.svelte';
 	import Fact from '#lib/components/Fact.svelte';
+	import NewsSection from '#lib/components/NewsSection.svelte';
+	import PeopleSection from '#lib/components/PeopleSection.svelte';
 	import ResearchSection from '#lib/components/ResearchSection.svelte';
-	import Section from '#lib/components/Section.svelte';
 	import Tag from '#lib/components/Tag.svelte';
 	import Modules from '#lib/components/modules/Modules.svelte';
 
@@ -51,14 +52,8 @@
 
 <Modules modules={event.modules} />
 
+<PeopleSection people={event.people} />
 <ResearchSection heading="Related Exhibition" items={[event.exhibition].filter(Boolean)} />
-
-{#if event.related?.length}
-	<Section heading="Related Events">
-		<ul class="col-span-full card-grid">
-			{#each event.related as related (related._id)}
-				<li><EventCard event={related} /></li>
-			{/each}
-		</ul>
-	</Section>
-{/if}
+<ResearchSection heading="Related Research" items={event.research} />
+<NewsSection heading="Related News" posts={event.news} />
+<EventSection heading="Related Events" events={event.related} />

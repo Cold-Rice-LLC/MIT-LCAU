@@ -199,7 +199,7 @@ A new page doesn't appear in the menu until it's added there, in [Site Settings]
 3. **Name**.
 4. **Positions**, separated by semicolons.
 
-Their research and courses list on their page on their own: add the person to a project's or course's **People** field.
+What they're part of lists on their page on its own, under Related Research, Courses, Exhibitions, Events and News: add the person to the **People** field of a project, course, exhibition, event or news post. Exhibitions, events and news show the newest four.
 
 **People → Roles** are the labels people are filtered by. Each has a **Title**, for one person ("PhD Student"), and a **Plural Title** for filters and tabs ("PhD Students"), if it's different.
 
@@ -214,8 +214,12 @@ Their research and courses list on their page on their own: add the person to a 
 - **When and Where**: **Starts** and **Ends** (date and time, in Cambridge time), **Location**, **Attendance** (e.g. "Free, RSVP Required") and **RSVP URL**, where the RSVP button goes.
 - **Excerpt** for the homepage card, which shows the date when it's empty, and **Image**.
 - **Content**, its modules, e.g. a Video module for the recording afterwards.
-- **Related Events** at the bottom of its page. Left empty, the next upcoming events show.
+- **People**, its speakers and hosts: their cards show under the event's content, and the event lists under Related Events on each person's page.
 - **Related Exhibition**, if it's part of one, e.g. its opening. Its card shows under the event's content.
+- **Related Research**: under the event, and the event lists under Related Events on each project's page.
+- **Related Events** at the bottom of its page. Left empty, the next upcoming events show.
+
+News posts that pick the event in their **Events** field list under Related News on its page, the newest four.
 
 An event is **upcoming** until it ends (with no end time, until the end of its day), then **past**, by itself: once it's over, the RSVP button disappears, Attendance reads "This event has ended.", and the menu shows it under Past Events instead of Upcoming.
 
@@ -250,9 +254,11 @@ A project has a **Year**, an exhibition **Opens** and **Closes** dates (and **Da
 
 - **Subtitle**, **Excerpt** and **Image**.
 - **Themes** and **Fields**, the Index's filters. A project's first theme shows on its card beside the year, e.g. "2025, Cities Initiative"; fields show as tags at the top of its page. Themes and Fields are their own lists in this section.
-- **People** (projects): lists the project on each person's page.
+- **People**: lists the project or exhibition on each person's page. An exhibition also shows them, under its content.
 - **Content**, with "On this page" on to start.
 - **Related Research** at the end of the page. On a project, up to four; left empty, the latest show, starting with those that share a theme. On an exhibition, it's left out when empty.
+
+A project's page also lists, newest four each, the events that pick it in their **Related Research** and the news posts that pick it in their **Research**.
 
 ![The top of a project's page](/static/guide/research-page.jpg)
 
@@ -293,6 +299,7 @@ A project has a **Year**, an exhibition **Opens** and **Closes** dates (and **Da
 - **Type**, e.g. Project Feature. Types are under **News → News Types**.
 - **Excerpt**, required: the description in All News and search results.
 - **Image**, and **Content**, its modules.
+- **People**, **Research** and **Events** the post is about. Each shows under the post's content, and the post lists under Related News on their pages.
 - **Related News**, up to three at the bottom of the page. Any left empty fill with the latest of the same type, then the latest of all.
 
 **News Landing** lists every post, newest first, twelve to a page. Its **Featured News**, up to three, show above All News on the first page, in order; they're listed under All News too.
@@ -571,7 +578,7 @@ The **SEO** section at the bottom of most documents sets how a page shows in sea
 | A grant                            | Has its Closes On date passed? Does it have a URL?                                                                 |
 | An opportunity on the About page   | Is **Open** on? Does the About page have an Opportunities module?                                                  |
 | A person on a role's page          | Do they have that role? Is the role among the page's Role Filters or the People module's roles?                    |
-| A project on someone's page        | Is the person in the project's (or course's) **People** field?                                                     |
+| Something on someone's page        | Is the person in the **People** field of the project, course, exhibition, event or post?                           |
 | A filter button                    | Filters with nothing in them yet are left out. Is it in the landing page's filters list, if that list isn't empty? |
 | A section under "On this page"     | Is "On this page" on? Is the module's **List in "On this page"** on, and does it have a heading or a label?        |
 | An image's alt text                | It's set in the **Media** tab, once per image.                                                                     |

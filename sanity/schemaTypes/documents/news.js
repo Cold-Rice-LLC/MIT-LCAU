@@ -35,6 +35,15 @@ export default defineType({
     }),
     imageField(),
     modulesField(),
+    referencesField('people', 'People', 'person', {
+      description: 'Under the post, and it’s listed under News on each person’s page.',
+    }),
+    referencesField('research', 'Research', 'research', {
+      description: 'Under the post, and it’s listed under News on each project’s page.',
+    }),
+    referencesField('events', 'Events', 'event', {
+      description: 'Under the post, and it’s listed under News on each event’s page.',
+    }),
     referencesField('relatedNews', 'Related News', 'news', {
       description:
         'Up to three posts. Any left empty are filled with the latest of the same type, then the latest of all.',

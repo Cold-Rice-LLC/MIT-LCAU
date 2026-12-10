@@ -63,6 +63,9 @@ export default defineType({
     ...classificationFields(),
     excerptField(),
     imageField(),
+    referencesField('people', 'People', 'person', {
+      description: 'Under the exhibition, and it’s listed on each person’s page.',
+    }),
     onThisPageField({initialValue: true}),
     modulesField(),
     referencesField('relatedResearch', 'Related Research', 'research', {

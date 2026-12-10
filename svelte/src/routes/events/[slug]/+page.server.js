@@ -6,14 +6,17 @@ import {
 	listedEvents,
 	listedResearch,
 	modulesFields,
+	newsNaming,
+	pickedPeople,
 	researchCard
 } from '#lib/sanity/modules.js';
 import { pageSeo, seoFields } from '#lib/sanity/seo.js';
 
 /**
- * An event, by slug, with its related events: those picked in the
- * Studio, or else the next four coming up, and the exhibition it's part
- * of, if any. `ended` decides between its RSVP and "This event has
+ * An event, by slug, with the people and research it picked, the
+ * exhibition it's part of, if any, the newest four news posts that name
+ * it, and its related events: those picked in the Studio, or else the
+ * next four coming up. `ended` decides between its RSVP and "This event has
  * ended.", and whether the menu shows it under Upcoming or Past.
  */
 export async function load({ params }) {
@@ -30,6 +33,9 @@ export async function load({ params }) {
 			rsvpUrl,
 			image{ asset },
 			modules[]{ ${modulesFields} },
+			"people": ${pickedPeople('people')},
+			"research": (research[]->)[${listedResearch}]{ ${researchCard} },
+			"news": ${newsNaming('events')},
 			"related": select(
 				count(relatedEvents) > 0 => (relatedEvents[]->)[defined(slug.current)]{ ${eventCard} },
 				*[${listedEvents} && _id != ^._id && dateTime(start) > dateTime($now)]
