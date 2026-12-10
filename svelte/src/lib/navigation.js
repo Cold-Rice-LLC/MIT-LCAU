@@ -24,7 +24,8 @@ const findTrail = (navigation, href) => {
  * in that link: "About → People → Name". A page under the section's
  * landing page instead, like an opportunity's under About's, is nested in
  * the section alone, with a null `link`: "About → Title". That holds even
- * when a link also points at the landing page, as Mission does.
+ * when a link also points at the landing page, as Mission does, or one in
+ * another section, as Grants' placeholder All Grants does.
  * A page can name the one it's nested in, by its href, as `parent`: an
  * event is under Upcoming Events or Past Events depending on its date.
  */
@@ -35,11 +36,11 @@ export const activeTrail = (navigation, pathname, parent) => {
 	if (here) return { ...here, nested: false };
 
 	const isUnder = (href) => href?.startsWith('/') && pathname.startsWith(`${href}/`);
+	const landings = navigation.filter((section) => section.landing).map(sectionHref);
 	for (const section of navigation) {
-		const landing = section.landing && sectionHref(section);
 		const link = section.links?.find((link) => {
 			const href = linkHref(link);
-			return href !== landing && isUnder(href);
+			return !landings.includes(href) && isUnder(href);
 		});
 		if (link) return { section, link, nested: true };
 	}
