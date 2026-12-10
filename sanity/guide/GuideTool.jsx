@@ -107,6 +107,16 @@ const Prose = styled.article`
   td:first-child {
     white-space: nowrap;
   }
+
+  /* Screenshots of the site, from guide/screenshots.mjs */
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.5rem 0 1rem;
+    border: 1px solid var(--card-border-color);
+    border-radius: 0.375rem;
+  }
 `
 
 export function GuideTool() {

@@ -2,7 +2,9 @@
 
 A guide to editing the LCAU website in the Studio: every section of the Content list, what each field does on the live site, and what to check when something doesn't show up.
 
-Last updated 2 December 2026.
+The pictures are of the site. The part a picture is about is outlined in pink, and numbered outlines match the numbered list under it. Where nothing on the site uses a field yet, the picture shows example content made for this guide, like "Example Lecture".
+
+Last updated 10 December 2026.
 
 ## Contents
 
@@ -96,6 +98,13 @@ There are two kinds of text field:
 
 Most documents have an **Excerpt**, the short description on cards and in lists, and an **Image**, cropped to 3:2 for cards around its hotspot (see [section 14](#14-images-video-alt-text-and-captions)).
 
+![An event's card on the homepage, its parts numbered](/static/guide/card.jpg)
+
+1. The tag: what kind of thing it is. Each kind has its own colour: events and exhibitions orange, news brown, research grey, courses pink and grants blue.
+2. The **Image**, cropped to 3:2.
+3. The **Title**.
+4. The **Excerpt**. The large cards on the homepage show it; smaller cards, like those in the Research Index, show the date or year instead. An event with no excerpt shows its date here.
+
 ### Modules
 
 Pages and most documents are built from **modules** in their **Content** field: blocks of content stacked in order, e.g. a Text, then a Gallery, then Details. Add one with **Add item** at the bottom of the field, and drag the handle on the left to reorder. Each type is described in [section 12](#12-modules).
@@ -104,9 +113,22 @@ Pages and most documents are built from **modules** in their **Content** field: 
 
 Documents with modules have a **Show "On this page"** switch. When it's on, the page lists links to its sections under the logo. Each module then has a **List in "On this page"** switch at the bottom, on to start, and while it's on, an **"On this page" Label** to call it something shorter there. Left empty, the label is the module's heading; a module with neither isn't listed, so give a heading-less module like an opening gallery a label (e.g. "Overview"), or turn its switch off. A page with an Introduction can list it too, under its **Introduction's "On this page" Label**.
 
+![The PhD Program page's "On this page" list, linking to its Information section](/static/guide/on-this-page.jpg)
+
+1. "On this page", under the logo. It stays in view as the page scrolls, and the section in view is purple.
+2. A module's link: its **"On this page" Label**, or else its heading.
+3. The module it goes to.
+
 ### Buttons and Notes
 
 Many places offer a **Note**, a line of purple text, over **Buttons**, a row of links, e.g. "Explore all research, exhibitions and sponsored courses." over **Visit Index**. Both are optional.
+
+![The top of the Research Landing, its parts numbered](/static/guide/intro-note-buttons.jpg)
+
+1. The **Headline**.
+2. The **Introduction**.
+3. The **Note**.
+4. The **Buttons**.
 
 ### SEO
 
@@ -122,6 +144,11 @@ Most documents end with a collapsed **SEO** section. Every field in it is option
 - **Featured** puts events, news, research, exhibitions, courses or grants first in the feed, in this order.
 - After them come the latest of everything else, up to 24 cards in all: upcoming events and exhibitions yet to open first, soonest first, then the rest, newest first. Grants show until they close. You don't need to do anything to add a new post or event; publishing it is enough.
 
+![The homepage's first screen](/static/guide/homepage-hero.jpg)
+
+1. A **Hero Slide**. Clicking the left or right half of the screen goes back or forward.
+2. Its **Caption**, after its place in the slides ("1 of 6").
+
 ### Landing pages
 
 Each landing page sits at the top of its section in the Content list. What they hold differs, because some only list documents:
@@ -135,8 +162,13 @@ Each landing page sits at the top of its section in the Content list. What they 
 **Pages → All other pages** holds one-off pages like About, Mission or the Privacy Statement, at `/` plus their slug. A page has:
 
 - **Headline**, the large heading at the top, e.g. "About LCAU", and a **Subtitle** under it, e.g. "Last updated on October 14, 2026". Both are optional.
-- **Introduction**, the large text under the headline, with its Note and Buttons under it. The Note and Buttons only show on the site when there's an Introduction.
+- **Introduction**, the large text under the headline, with its Note and Buttons under it. The Note and Buttons only show on the site when there's an Introduction. (See the picture under [Buttons and Notes](#buttons-and-notes).)
 - **Content**, its modules.
+
+![The top of the Privacy Statement](/static/guide/headline-subtitle.jpg)
+
+1. The **Headline**.
+2. The **Subtitle**.
 
 A new page doesn't appear in the menu until it's added there, in [Site Settings](#13-site-settings-menu-footer-and-sharing).
 
@@ -149,6 +181,23 @@ A new page doesn't appear in the menu until it's added there, in [Site Settings]
 - **Positions**, e.g. "Faculty Director", one per line in the list.
 - **Photo**, required: square on cards, 3:2 on their page.
 - **Bio**, **Contact** (under the photo, e.g. their office and email) and **Links**, e.g. Google Scholar.
+
+![A person's page, its parts numbered](/static/guide/person-page.jpg)
+
+1. **Name**.
+2. **Positions**.
+3. **Roles**.
+4. **Photo**, 3:2 here.
+5. **Bio**.
+6. **Contact**.
+7. **Links**.
+
+![A person's card on the People page](/static/guide/person-card.jpg)
+
+1. Their first role, or the role the list is of.
+2. **Photo**, square here.
+3. **Name**.
+4. **Positions**, separated by semicolons.
 
 Their research and courses list on their page on their own: add the person to a project's or course's **People** field.
 
@@ -170,6 +219,21 @@ Their research and courses list on their page on their own: add the person to a 
 
 An event is **upcoming** until it ends (with no end time, until the end of its day), then **past**, by itself: once it's over, the RSVP button disappears, Attendance reads "This event has ended.", and the menu shows it under Past Events instead of Upcoming.
 
+![The top of an upcoming event's page](/static/guide/event-header.jpg)
+
+1. **Title**.
+2. **Subtitle**.
+3. **Type**, with an "Upcoming" tag under it until the event is over.
+4. **Starts** and **Ends**.
+5. **Location**, when it's filled in.
+6. **Attendance**, with the RSVP button under it, which goes to the **RSVP URL**.
+
+![The same part of a past event's page](/static/guide/event-header-past.jpg)
+
+1. Once the event is over, Attendance reads "This event has ended." and the RSVP button is gone.
+
+![The same event's Related Exhibition, under its content](/static/guide/event-related-exhibition.jpg)
+
 **Events Landing** lists what's coming up, soonest first, the latest past events and a calendar. It has only a Headline.
 
 **Events Archive** (`/events/all`, "Past Events" in the menu) lists every event, newest first, with a search and Type filters. Its **Type Filters** are the buttons, in order; left empty, every type shows A–Z.
@@ -190,9 +254,28 @@ A project has a **Year**, an exhibition **Opens** and **Closes** dates (and **Da
 - **Content**, with "On this page" on to start.
 - **Related Research** at the end of the page. On a project, up to four; left empty, the latest show, starting with those that share a theme. On an exhibition, it's left out when empty.
 
+![The top of a project's page](/static/guide/research-page.jpg)
+
+1. **Title**.
+2. **Subtitle**.
+3. The **Year**, then its kind and its **Fields** as tags.
+
 **Research Landing** has a Headline, Introduction and buttons over the latest six projects, six exhibitions and three courses, which fill in on their own.
 
+![A project's card in the Research Index](/static/guide/research-card.jpg)
+
+1. The tag: Research, Exhibition or Course.
+2. **Image**.
+3. **Title**.
+4. **Year** and the first of its **Themes**. An exhibition shows its dates here, and a course its Course Year.
+
 **Research Index** (`/research/all`) lists everything, newest first, with a search and Theme and Field filters. Its **Theme Filters** and **Field Filters** set the choices, in order; left empty, every one shows A–Z. Link to a filtered Index with a link's Section or Filter, e.g. `?type=courses`.
+
+![The Research Index's controls](/static/guide/research-index.jpg)
+
+1. **Type**: research, exhibitions or courses. This is what `?type=courses` sets.
+2. **Filters**: a menu each for Year, Theme and Field. A menu with nothing to choose from is left out.
+3. The search.
 
 ## 7. Education
 
@@ -220,6 +303,20 @@ A project has a **Year**, an exhibition **Opens** and **Closes** dates (and **Da
 
 Each has an **Excerpt** for that list; **At the Top**: **Term** (e.g. "1-Year Appointment"), **Hiring Range**, **Posted On** and **Deadline** (text, e.g. "Rolling applications until filled."); an **Application URL** for both Apply buttons; and **Description**, **Details** and **How to Apply**.
 
+![The top of an opportunity's page](/static/guide/opportunity-page.jpg)
+
+1. **Title**.
+2. **Term**.
+3. **Hiring Range**.
+4. **Posted On**.
+5. **Deadline**, with the first Apply button under it, which goes to the **Application URL**.
+
+![The rest of an opportunity's page](/static/guide/opportunity-body.jpg)
+
+1. **Description**.
+2. **Details**.
+3. **How to Apply**, with the second Apply button.
+
 Turning **Open** off takes it out of the list, but keeps its page, so links to it still work.
 
 ## 10. Collaborations
@@ -231,7 +328,19 @@ Turning **Open** off takes it out of the list, but keeps its page, so links to i
 - **Date**, for their order. It doesn't show on the site.
 - **Image** and **Text**, side by side on the Case Studies page.
 
-**Collaborations Landing** and **Case Studies Landing** are built from modules. A **Case Studies** module shows three case studies anywhere: the latest, or any picked by hand.
+![A case study's section of the Case Studies page](/static/guide/case-studies-page.jpg)
+
+1. **Partner**.
+2. **Image**.
+3. **Text**.
+
+**Collaborations Landing** and **Case Studies Landing** are built from modules. A **Case Studies** module shows three case studies anywhere: the latest, or any picked by hand. Each card links to its case study's section:
+
+![A case study's card](/static/guide/case-study-card.jpg)
+
+1. **Image**.
+2. **Title**.
+3. **Partner**.
 
 ## 11. Grants
 
@@ -249,23 +358,117 @@ Turning **Open** off takes it out of the list, but keeps its page, so links to i
 
 Every module has an optional **Heading**. With "On this page" on, every module with a heading or a label is listed there unless its switch is off (see [section 2](#on-this-page)).
 
-| Module             | What it shows                                                                                                                                                                                                                                                               |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Text**           | A column of formatted text, with a Note and Buttons. **Size: Large** is large text across more of the page, like the About page's Mission. Over regular text, the **Heading Style** can be large and centered, or small, over the text.                                     |
-| **Text and Media** | Text with one or two images, or a video, **beside** the text (left or right; cropped to 3:2 or its original shape) or **above** it. Two images or a video always go above. **Show Cards Underneath** adds research, exhibitions or courses under it, like Related Research. |
-| **Video**          | A YouTube or Vimeo video the full width of the page, like a lecture's recording.                                                                                                                                                                                            |
-| **Gallery**        | A set of images, as a **Carousel** ("1 of 5") or a **Grid** that opens each image full-screen.                                                                                                                                                                              |
-| **Images**         | One image, or two side by side, uncropped, each with its caption. A landscape image shows wider than a portrait one.                                                                                                                                                        |
-| **Quote**          | A pull quote and its **Attribution**.                                                                                                                                                                                                                                       |
-| **Details**        | Groups of small text, each with an optional heading and buttons, like Project Credits, Press & Awards or Team. A button can link to a file, e.g. "Download PDF".                                                                                                            |
-| **Cards**          | Research, exhibitions or courses: **the latest** of one kind (optionally only those with a theme or field; four to a row, up to 12) or any **picked by hand**, with a Note and Buttons under them.                                                                          |
-| **Case Studies**   | Three case studies, the latest or picked by hand, each linking to its section of the Case Studies page.                                                                                                                                                                     |
-| **Accordion**      | Questions or topics that open to show their text, like an FAQ.                                                                                                                                                                                                              |
-| **People**         | A **Grid** of everyone with a role, or people picked one by one, with text, a Note and Buttons. Or **Role tabs**, like the About page's: one tab per role, with the first four people in each and a link to People.                                                         |
-| **Names**          | A long list of names in four columns, one to a line, like Past Scholars. Names can be links.                                                                                                                                                                                |
-| **Opportunities**  | Every open opportunity, newest first, then a Subheading and text under the list, like "Employment at MIT". The list hides when none are open.                                                                                                                               |
-| **Open Calls**     | Every open grant, newest first. Edit the grants under Grants. The section hides when none are open.                                                                                                                                                                         |
-| **Columns**        | Two or three columns of text side by side, each with a heading, like the About page's Contact.                                                                                                                                                                              |
+Each module below is shown where it's used on the site, outlined in pink.
+
+### Text
+
+A column of formatted text, with a Note and Buttons. **Size: Large** is large text across more of the page, like the About page's Mission:
+
+![A Text module, Size: Large, on the About page](/static/guide/module-text-large.jpg)
+
+Over regular text, the **Heading Style** can be large and centered, or small, over the text, as on courses:
+
+![A Text module with a small heading, on a course](/static/guide/module-text-small-heading.jpg)
+
+### Text and Media
+
+Text with one or two images, or a video, **beside** the text (left or right; cropped to 3:2 or its original shape) or **above** it. Two images or a video always go above.
+
+![A Text and Media module on the About page](/static/guide/module-text-media.jpg)
+
+With its image **above** the text:
+
+![A Text and Media module with its image above the text](/static/guide/module-text-media-above.jpg)
+
+**Show Cards Underneath** adds research, exhibitions or courses under it, like Related Research. This one also keeps its image's **Original** shape:
+
+![A Text and Media module with cards underneath, on the Grants page](/static/guide/module-text-media-cards.jpg)
+
+### Video
+
+A YouTube or Vimeo video the full width of the page, like a lecture's recording.
+
+![A Video module on an event](/static/guide/module-video.jpg)
+
+### Gallery
+
+A set of images, as a **Carousel** ("1 of 5") or a **Grid** that opens each image full-screen.
+
+![A Gallery module as a carousel, on the About page](/static/guide/module-gallery.jpg)
+
+![A Gallery module as a grid](/static/guide/module-gallery-grid.jpg)
+
+### Images
+
+One image, or two side by side, uncropped, each with its caption. A landscape image shows wider than a portrait one.
+
+![An Images module with one image, on a course](/static/guide/module-images-one.jpg)
+
+![An Images module with two images, on the same course](/static/guide/module-images-two.jpg)
+
+### Quote
+
+A pull quote and its **Attribution**.
+
+![A Quote module in a news post](/static/guide/module-quote.jpg)
+
+### Details
+
+Groups of small text, each with an optional heading and buttons, like Project Credits, Press & Awards or Team. A button can link to a file, e.g. "Download PDF".
+
+![A Details module with one group, Links, on an event](/static/guide/module-details.jpg)
+
+### Cards
+
+Research, exhibitions or courses: **the latest** of one kind (optionally only those with a theme or field; four to a row, up to 12) or any **picked by hand**, with a Note and Buttons under them.
+
+![A Cards module of the latest courses, on the Education page](/static/guide/module-cards.jpg)
+
+### Case Studies
+
+Three case studies, the latest or picked by hand, each linking to its section of the Case Studies page.
+
+![A Case Studies module](/static/guide/module-case-studies.jpg)
+
+### Accordion
+
+Questions or topics that open to show their text, like an FAQ.
+
+![An Accordion module on the PhD Program page](/static/guide/module-accordion.jpg)
+
+### People
+
+A **Grid** of everyone with a role, or people picked one by one, with text, a Note and Buttons:
+
+![A People module as a grid, on the Education page](/static/guide/module-people-grid.jpg)
+
+Or **Role tabs**, like the About page's: one tab per role, with the first four people in each and a link to People:
+
+![A People module with role tabs, on the About page](/static/guide/module-people-tabs.jpg)
+
+### Names
+
+A long list of names in four columns, one to a line, like Past Scholars. Names can be links.
+
+![A Names module on the Education page](/static/guide/module-names.jpg)
+
+### Opportunities
+
+Every open opportunity, newest first, then a Subheading and text under the list, like "Employment at MIT". The list hides when none are open.
+
+![The Opportunities module on the About page](/static/guide/module-opportunities.jpg)
+
+### Open Calls
+
+Every open grant, newest first. Edit the grants under Grants. The section hides when none are open.
+
+![The Open Calls module on the Grants page](/static/guide/module-open-calls.jpg)
+
+### Columns
+
+Two or three columns of text side by side, each with a heading, like the About page's Contact.
+
+![A Columns module on the About page](/static/guide/module-columns.jpg)
 
 ## 13. Site Settings: menu, footer and sharing
 
@@ -273,17 +476,36 @@ Every module has an optional **Heading**. With "On this page" on, every module w
 
 ### Main Menu
 
-The sections across the top of every page, in order. Each **Menu Section** has a **Title**, e.g. Events; a **Landing Page**, where the title goes (left empty, the title goes to its first link); and **Links**, the pages listed under it. A page under a link's address, like a person under People, highlights that link in the menu.
+The sections across the top of every page, in order. Each **Menu Section** has a **Title**, e.g. Events; a **Landing Page**, where the title goes (left empty, the title goes to its first link); and **Links**, the pages listed under it. The menu opens to show every section's links when the pointer is over it:
+
+![The menu, open](/static/guide/main-menu.jpg)
+
+1. A Menu Section's **Title**.
+2. Its **Links**.
+
+Closed, the menu shows where you are. A page under a link's address, like a person under People, is shown under that link:
+
+![The closed menu on a person's page](/static/guide/menu-current.jpg)
+
+1. The section, the link the page is under, and the page itself in purple.
 
 ### Explore Links
 
 The large links above the footer, like "Our Events". On desktop, hovering one shows its **Description** and **Image**.
+
+![The Explore Links, with the pointer over "Our Events"](/static/guide/explore-links.jpg)
+
+1. The link's **Label**.
+2. Its **Description**, on wide screens.
+3. Its **Image**, which grows out of the column under the logo.
 
 ### Footer
 
 - **Section #1**: the **Newsletter Heading** over the email signup, and a **Links Heading** over **Links**, e.g. social media accounts.
 - **Section #2**: a **Heading** (e.g. "Sitemap") over two columns of lines, each line on its own and an empty line for a gap.
 - **Section #3**: a **Heading** (desktop only) over **Text** under the MIT logo, e.g. the address, phone number and email.
+
+![The footer, its sections numbered](/static/guide/footer.jpg)
 
 ### SEO
 
