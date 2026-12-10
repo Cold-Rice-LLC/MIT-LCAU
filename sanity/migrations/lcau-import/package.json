@@ -1,0 +1,12 @@
+{
+  "name": "lcau-import",
+  "private": true,
+  "type": "module",
+  "description": "One-off import of lcau.mit.edu (Drupal) pages into Sanity",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}

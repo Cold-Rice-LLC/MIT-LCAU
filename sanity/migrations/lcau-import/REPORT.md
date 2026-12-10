@@ -1,0 +1,196 @@
+# lcau.mit.edu import report
+
+## Documents
+- person: 80
+- researchTheme: 7
+- research: 74
+- event: 89
+- exhibition: 14
+- news: 119
+- grant: 3
+- course: 3
+- educationPage: 1
+- opportunity: 2
+
+## News types (guessed)
+- news-type-call-for-proposals: 13
+- news-type-announcement: 29
+- news-type-project-feature: 73
+- news-type-exhibition-opening: 4
+
+## Grants
+- Call for Proposals: Joint Architecture and Planning Course Support (posted 2024-09-06, closes 2024-10-07)
+- CALL for Proposals - Sidara Urban Research Seed Grant (posted 2024-04-16, closes 2024-05-03)
+- LCAU 2027 Seed Grants (posted 2026-12-07, closes 2027-01-15)
+
+## Names not matched to a person (121)
+- Adele Santos: /research/infrastructure
+- Alan Berger: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms, /research/future-suburbia, /research/model-agribusiness-cities-africa-ghana, /research/new-meadowlands-rebuild-design, /research/suburban-areas-most-affected-automated-driving
+- Alena Titova: /research/policy-perspectives-infrastructure
+- Alexander D'Hooghe: /research/health-urbanism, /research/infrastructure, /research/model-agribusiness-cities-africa-ghana, /research/new-meadowlands-rebuild-design
+- Alexis Howland: /research/new-meadowlands-rebuild-design
+- Ali Al-Sammarraie: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms, /research/next-generation-american-suburbs
+- Alicia Rouault: /research/new-meadowlands-rebuild-design
+- Amber Christoffersen: /research/equitable-resilience, /research/malden-river-works
+- Andrew Turco: /research/new-meadowlands-rebuild-design
+- Aria Finkelstein: /research/new-model-urban-rural-fringe-jiangsu-province
+- Ariel Noyman: /research/new-meadowlands-rebuild-design
+- Armin Akhavan: /research/atlas-lighting
+- Arsen Mamikonyan: /research/automated-outlier-detection-smart-lighting-applications
+- Bahij Chancey: /research/policy-perspectives-infrastructure
+- Balakrishnan Rajagopal: /research/equitable-resilience-climate-change
+- Barbara Murphy: /research/malden-river-works
+- Billy Zeng.: /research/malden-river-works
+- Bobby Knox: /research/malden-river-works
+- Brent Ryan: /research/developing-littoral-gradient, /research/disaster-resilient-housing-rurban-saurashtra-chitravad-village
+- Carlos Aragon: /research/equitable-resilience, /research/malden-river-works
+- Case Brown: /research/health-urbanism, /research/new-meadowlands-rebuild-design, /research/next-generation-american-suburbs
+- Casey Brown: /research/future-suburbia, /research/suburban-areas-most-affected-automated-driving
+- Cassia Schuler: /research/policy-perspectives-infrastructure
+- Celina Balderas Guzman: /research/infrastructure, /research/strategies-urban-stormwater-wetlands
+- Celina Balderas-Guzman: /research/health-urbanism
+- Celina Balderas-Guzmán: /research/model-agribusiness-cities-africa-ghana
+- Christopher Zegras: /research/policy-perspectives-infrastructure
+- David Vega-Barachowitz: /research/coding-third-condition, /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston
+- Debora Mesa Molina: /research/exploring-livework-typologies-affordable-housing-cartagena-colombia
+- Debora Mesa: /research/new-neighborhood-livelihood-based-approach-idea-home
+- Deborah Burke: /research/equitable-resilience, /research/malden-river-works
+- Dongqing Han: /research/new-model-urban-rural-fringe-jiangsu-province
+- Edoardo Saba: /research/coding-third-condition
+- Edward Barbour: /research/smarter-lighting-urban-environments-informed-mobile-phone-activity
+- Emmanuel Marsh: /research/malden-river-works
+- Erga Pierrette: /research/malden-river-works
+- Evan Spetrini: /research/malden-river-works
+- Fadi Masoud: /research/coding-third-condition, /research/developing-littoral-gradient, /research/seeking-resiliency-south-florida
+- Gabriel Kozlowski: /research/inner-city-affordable-housing-models-sao-paulo-brazil
+- Gary Christenson: /research/equitable-resilience, /research/malden-river-works
+- Halley Brunsteter: /research/health-urbanism
+- Hayrettin Gunc: /research/atlas-lighting
+- Henry Jacoby: /research/policy-perspectives-infrastructure
+- Ismael Medina Manzano: /research/eixo-atlantico-porto-vigo-la-coruna
+- James Wescoat: /research/disaster-resilient-housing-rurban-saurashtra-chitravad-village, /research/infrastructure, /research/new-meadowlands-rebuild-design
+- Jeffrey Levine: /research/policy-perspectives-infrastructure
+- Jianguo Wang: /research/new-model-urban-rural-fringe-jiangsu-province
+- Jihak Hong: /research/new-meadowlands-rebuild-design
+- Jocelyn Drummond: /research/health-urbanism
+- John Ochsendorf: /research/policy-perspectives-infrastructure
+- John Reilly: /research/policy-perspectives-infrastructure
+- Jonah Rogoff: /research/new-meadowlands-rebuild-design
+- Jonah Susskind: /research/cataloguing-interface-wildfire-and-urban-development-california, /research/next-generation-american-suburbs, /research/strategies-urban-stormwater-wetlands
+- Jonathan Kongoletos: /research/cultural-resilience
+- Jordan Browne: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms
+- Jordan: /research/cultural-resilience
+- Karen Buck: /research/equitable-resilience, /research/malden-river-works
+- Karim Hamza: /research/future-suburbia, /research/suburban-areas-most-affected-automated-driving
+- Kate Goldstein: /research/new-meadowlands-rebuild-design
+- Kathleen M. Vandiver: /research/malden-river-works
+- Keith Lee: /research/policy-perspectives-infrastructure
+- Kenneth Laberteaux: /research/future-suburbia, /research/suburban-areas-most-affected-automated-driving
+- Kevin Li: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms
+- Khalil Kaba: /research/malden-river-works
+- Kobi Ruthenberg: /research/model-agribusiness-cities-africa-ghana
+- Lan Zhou: /research/new-model-urban-rural-fringe-jiangsu-province
+- Laura Le: /research/malden-river-works
+- Laura S. Wainer: /research/assessing-urban-resilience-low-income-housing-enterprises-colombia
+- Laura Wainer: /research/pursuing-equitable-resilience-through-affordable-housing
+- Laura...: /research/equitable-resilience
+- Lillian Kology: /research/cultural-resilience
+- Lily Perkins-High: /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston
+- Linda Cline: /research/equitable-resilience, /research/malden-river-works
+- Linda Shi: /research/manufacturing-security
+- Lisbeth Shepherd: /research/policy-perspectives-infrastructure
+- Manoel Xavier: /research/strategies-urban-stormwater-wetlands
+- Marcia Manong: /research/malden-river-works
+- Maria Law Adams: /research/equitable-resilience, /research/malden-river-works
+- Marie Law Adams: /research/disaster-resilient-housing-rurban-saurashtra-chitravad-village, /research/equitable-resilience, /research/housing, /research/malden-river-works, /research/neighborhood-upgrading-productive-public-space-and-housing-improvements-georgetown-guyana
+- Mario Giampieri: /research/next-generation-american-suburbs
+- Marisa Morán Jahn: /research/policy-perspectives-infrastructure
+- Mark Brennan: /research/disasters-and-displacement-evictions-immediate-aftermath-natural-disaster
+- Marta Gonzalez: /research/smarter-lighting-urban-environments-informed-mobile-phone-activity
+- Meejin Yoon: /research/new-meadowlands-rebuild-design
+- Melanie Gárate: /research/equitable-resilience, /research/malden-river-works
+- Melina Philippou: /research/cultural-resilience
+- Menghan Li: /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston
+- Michael Foster: /research/new-meadowlands-rebuild-design
+- Ming Ge: /research/new-model-urban-rural-fringe-jiangsu-province
+- NRC Tailoring Unit: /research/cultural-resilience
+- Nader Tehrani: /research/infrastructure
+- Natalie Bellefleur: /research/cultural-resilience
+- Norwegian Refugee Council: /research/cultural-resilience
+- Paul Bradley: /research/manufacturing-security
+- Peter Bailis: /research/automated-outlier-detection-smart-lighting-applications
+- Phillip Clay: /research/health-urbanism
+- Qiuying Sun: /research/new-model-urban-rural-fringe-jiangsu-province
+- Ramon Norales: /research/malden-river-works
+- Ryan Kurlbaum: /research/health-urbanism
+- Samantha Cohen: /research/strategies-urban-stormwater-wetlands
+- Sara Brown: /research/model-agribusiness-cities-africa-ghana
+- Sayjel Patel: /research/health-urbanism
+- Shuqi Gao: /research/shrinking-cities-us-and-china
+- Sneha Mandhan: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms
+- Souad Akib: /research/equitable-resilience, /research/malden-river-works
+- Susanne Schindler: /research/policy-perspectives-infrastructure
+- Tanvi Sharma: /research/malden-river-works
+- Tyler Swingle: /research/strategies-urban-stormwater-wetlands
+- Victor Rocco: /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston
+- Waishan Qiu: /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms, /research/strategies-urban-stormwater-wetlands
+- Wenfei Xu: /research/new-meadowlands-rebuild-design
+- Winn Costantini: /research/policy-perspectives-infrastructure
+- Xi Qiu: /research/developing-littoral-gradient
+- Xio Alvarez: /research/equitable-resilience, /research/malden-river-works
+- Yaccov Ruthenberg: /research/new-meadowlands-rebuild-design
+- Yafei Han: /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston
+- Yao Zhang: /research/new-model-urban-rural-fringe-jiangsu-province
+- Ying Long: /research/shrinking-cities-us-and-china
+- Zaatari Camp: /research/cultural-resilience
+- Zachary Berzolla: /research/policy-perspectives-infrastructure
+- Zachary Lamb: /research/manufacturing-security
+
+## Issuu embeds turned into links
+- /research/disaster-resilient-housing-rurban-saurashtra-chitravad-village: https://e.issuu.com/embed.html#5863136/61321333
+- /research/exploring-livework-typologies-affordable-housing-cartagena-colombia: https://e.issuu.com/embed.html#5863136/61321204
+- /research/high-altitude-urbanism-lurin-valley-peru: https://e.issuu.com/embed.html#5863136/61322604
+- /research/inner-city-affordable-housing-models-sao-paulo-brazil: https://e.issuu.com/embed.html#5863136/61321912
+- /research/neighborhood-upgrading-productive-public-space-and-housing-improvements-georgetown-guyana: https://e.issuu.com/embed.html#5863136/61326010
+- /research/new-neighborhood-livelihood-based-approach-idea-home: https://e.issuu.com/embed.html#5863136/61321204
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/1._jahn-segal_carehaus_full_
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/2._schindler_cooperatives_2pg_
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/3._levine_affordable_housing_2pg_
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/4._reinhart_energy_efficiency_f_
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/5._mueller.ochsendorf
+- /research/policy-perspectives-infrastructure: https://issuu.com/prurobinson/docs/6._monchaux.zegras_ccc_f_
+- /research/strategies-urban-stormwater-wetlands: https://e.issuu.com/embed.html#5863136/61629937
+- /research/villages-tomorrow-new-housing-models-rural-lands-kigali-rwanda: https://e.issuu.com/embed.html#5863136/61321888
+- /events/future-suburbia-0: https://e.issuu.com/embed.html#5863136/34319703
+
+## Notes
+- /research/abu-dhabi-scenario-planning-design-new-sustainable-neighborhood-forms: no theme
+- /research/atlas-lighting: no theme
+- /research/atlas-popular-transport: no theme
+- /research/automated-outlier-detection-smart-lighting-applications: no theme
+- /research/benchmark-nsw: no theme
+- /research/beyond-prompts: no theme
+- /research/coding-third-condition: no theme
+- /research/developing-littoral-gradient: no theme
+- /research/eixo-atlantico-porto-vigo-la-coruna: no theme
+- /research/empowering-indigenous-communities-climate-resilience-migration-planning-la-guajira: no theme
+- /research/future-mobility: no theme
+- /research/health-urbanism: no theme
+- /research/infrastructure: heading “Learn More” with nothing under it
+- /research/model-agribusiness-cities-africa-ghana: no theme
+- /research/new-meadowlands-rebuild-design: no theme
+- /research/new-model-urban-rural-fringe-jiangsu-province: no theme
+- /research/people-powered-gen-ai-collaborating-generative-ai-civic-engagement: placeholder year 1999 left out
+- /research/people-powered-gen-ai-collaborating-generative-ai-civic-engagement: no theme
+- /research/people-powered-generative-ai-playbook: placeholder year 1999 left out
+- /research/rising-tides-relocation-and-sea-level-rise-metropolitan-boston: no theme
+- /research/sculpted-skeletons-advanced-manufacturing-structurally-optimized-concrete-housing-middle: no theme
+- /research/seeking-resiliency-south-florida: no theme
+- /research/sensing-gardens: no theme
+- /research/shrinking-cities-us-and-china: no theme
+- /research/smarter-lighting-urban-environments-informed-mobile-phone-activity: no theme
+- /research/strategies-urban-stormwater-wetlands: no theme
+- /research/unboxed-city: no theme
+- /events/information-conference-2025: series Conference + Exhibit + Misc.; typed as Conference
+- /news/rebuilding-supply-affordable-housing: heading “Re-watch the event below:” with nothing under it
+- /engage-connect: left out a “horizontal-cards-news-events” paragraph
